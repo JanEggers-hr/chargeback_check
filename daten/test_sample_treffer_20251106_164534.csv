@@ -1,0 +1,24 @@
+Deskriptor-Übereinstimmungsbericht
+Eingabedatei: test_sample.csv
+Geprüft gegen: deskriptoren.txt
+Zeitstempel: 2025-11-06 16:45:34
+--------------------------------------------------------------------------------
+
+Zeile 3: TX002,2024-11-02,Online Shop,49.99,Order via ndsgdn.com gateway
+  Gefundene Deskriptoren: ndsgdn.com
+
+Zeile 5: TX004,2024-11-04,Payment Gateway,99.99,Transaction through ccsuptcntr.com
+  Gefundene Deskriptoren: ccsuptcntr.com, suptcntr.com
+
+Zeile 7: TX006,2024-11-06,Digital Service,15.99,Payment via fndsnw.com portal
+  Gefundene Deskriptoren: fndsnw.com
+
+Zeile 9: TX008,2024-11-08,Service XYZ,55.00,Payment processed by systembins.com
+  Gefundene Deskriptoren: systembins.com
+
+
+--------------------------------------------------------------------------------
+Verarbeitung abgeschlossen!
+Verarbeitete Zeilen gesamt: 9
+Zeilen mit Übereinstimmungen: 4
+Ergebnisse gespeichert in: test_sample_treffer_20251106_164534.txt

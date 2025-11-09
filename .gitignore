@@ -30,7 +30,8 @@ MANIFEST
 #  Usually these files are written by a python script from a template
 #  before PyInstaller builds the exe, so as to inject date/other infos into it.
 *.manifest
-*.spec
+# Uncomment if you want to version .spec files for reproducible builds:
+# *.spec
 
 # Installer logs
 pip-log.txt
@@ -205,3 +206,28 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# AI
+CLAUDE.md
+
+# ==================================
+# Project-specific files
+# ==================================
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# auto-py-to-exe output
+output/
+
+# Program output files (treffer = matches/hits)
+*_treffer_*.txt
+
+# Test PDFs and CSVs (optional - uncomment if you don't want to commit test data)
+# *.pdf
+# *.csv
+
+# Keep start scripts in version control (they're useful for distribution)
+# start.command and start_dist.command should be committed
